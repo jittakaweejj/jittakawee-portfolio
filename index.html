@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jittakawee Kaewbuasa — Portfolio</title>
+  <meta name="description" content="Portfolio of Jittakawee Kaewbuasa — graphic design, illustration, publication, photography and installation.">
+
+  <!-- Adobe Fonts (chanson-damour + ibm-plex-sans) -->
+  <link rel="stylesheet" href="https://use.typekit.net/hvj0kiv.css">
+
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- ================= HEADER (shared by every page) ================= -->
+  <header class="site-header">
+    <a href="#/" class="logo" data-link aria-label="Back to Home">J</a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="#/about" data-link data-nav="about">About</a>
+      <a href="#/works" data-link data-nav="works">Works</a>
+    </nav>
+  </header>
+
+  <main id="app">
+
+    <!-- ================= HOME (page19nov-11) =================
+         Every piece is placed with --x / --y / --w (% of the 1440 × 816 stage).
+         Phones use --mx / --my / --mw instead (see style.css). -->
+    <section class="page page--home" data-page="home" aria-label="Home">
+      <div class="home-stage">
+
+        <!-- faded photos; every click on the page moves them to new spots (script.js) -->
+        <img class="home-photo" src="./assets/home/home1.jpg"  alt=""
+             style="--x:36.36; --y:36.29; --w:35.2;  --o:.55; --mx:10; --my:36; --mw:80; --d:0s">
+        <img class="home-photo" src="./assets/home/home2.jpg" alt=""
+             style="--x:63.64; --y:21.68; --w:25.6;  --o:.4;  --mx:56; --my:20; --mw:42; --d:.2s">
+        <img class="home-photo" src="./assets/home/home3.jpg" alt=""
+             style="--x:29.15; --y:27.61; --w:16;    --o:.4;  --mx:2;  --my:26; --mw:36; --d:.4s">
+        <img class="home-photo" src="./assets/home/home4.jpg"  alt=""
+             style="--x:9.09;  --y:10.76; --w:9.6;   --o:.4;  --mx:4;  --my:4;  --mw:26; --d:.6s">
+        <img class="home-photo" src="./assets/home/home5.jpg" alt=""
+             style="--x:16.15; --y:37.10; --w:25.6;  --o:.45; --mx:4;  --my:62; --mw:40; --d:.8s">
+        <img class="home-photo" src="./assets/home/home6.jpg"  alt=""
+             style="--x:77.95; --y:71.36; --w:9.85;  --o:.45; --mx:68; --my:64; --mw:28; --d:1s">
+
+        <!-- Letters are split into spans by script.js.
+             They start scattered and gather into the name when the page is clicked. -->
+        <h1 class="home-name" id="heroName">Jittakawee</h1>
+        <p class="home-hint" aria-hidden="true">click</p>
+
+        <!-- purple ornament along the bottom, "drawn" from left to right -->
+        <img class="ornament ornament--back"  src="./assets/ornament/border-back.png"  alt="" aria-hidden="true">
+        <img class="ornament ornament--front" src="./assets/ornament/border-front.png" alt="" aria-hidden="true">
+      </div>
+    </section>
+
+
+    <!-- ================= ABOUT (page19nov-12) ================= -->
+    <section class="page page--about" data-page="about" aria-label="About me">
+      <div class="about-wrap">
+        <img class="side-ornament side-ornament--left"  src="./assets/ornament/side-left.png"  alt="" aria-hidden="true">
+        <img class="side-ornament side-ornament--right" src="./assets/ornament/side-right.png" alt="" aria-hidden="true">
+
+        <div class="about">
+          <figure class="about__photo">
+            <img src="./Profile-web.jpg" alt="Portrait of Jittakawee Kaewbuasa">
+          </figure>
+
+          <div class="about__body">
+            <h2 class="about__name">Jittakawee Kaewbuasa</h2>
+            <p class="about__bio">
+              A multidisciplinary communication designer driven by a deep curiosity about the
+              mechanics of creative thought and the intersection of culture, language, and design.
+              Experienced in research-driven experimentation and interactive storytelling.
+            </p>
+
+            <div class="about__cols">
+              <div class="about__block">
+                <h3 class="label">Education</h3>
+                <ul class="about__list">
+                  <li>
+                    <strong>Bachelor of Fine and Applied Arts</strong> (2024–Present)<br>
+                    International Program in Communication Design, Faculty of Architecture.
+                  </li>
+                  <li>
+                    <strong>Secondary Education</strong> (2020–2022)<br>
+                    Visual Art Major at Srinakharinwirot University Prasarnmit Demonstration School
+                  </li>
+                </ul>
+              </div>
+
+              <div class="about__block">
+                <h3 class="label">Software</h3>
+                <ul class="about__list about__list--software">
+                  <li>Adobe Illustrator</li>
+                  <li>Adobe Photoshop</li>
+                  <li>Adobe InDesign</li>
+                  <li>Adobe Premiere Pro</li>
+                  <li>Adobe Lightroom</li>
+                  <li>Adobe After Effects</li>
+                  <li>TouchDesigner</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="about__block about__block--wide">
+              <h3 class="label">Work Experience</h3>
+              <div class="exp">
+                <section class="exp__year">
+                  <h4 class="exp__date">(2026)</h4>
+                  <ul class="exp__list">
+                    <li><strong>Passage Upon the Sea</strong><span>Visual design</span></li>
+                    <li><strong>BKK Book District Development Project</strong><span>Exhibition design</span></li>
+                    <li><strong>The Rotes of Roots</strong><span>Exhibitior</span></li>
+                    <li><strong>Graphics Unfolded</strong><span>Documentary</span></li>
+                    <li><strong>Bio/Rama</strong><span>Exhibitor</span></li>
+                  </ul>
+                </section>
+                <section class="exp__year">
+                  <h4 class="exp__date">(2025)</h4>
+                  <ul class="exp__list">
+                    <li><strong>Commbain</strong><span>Exhibitor/Editor</span></li>
+                  </ul>
+                </section>
+                <section class="exp__year">
+                  <h4 class="exp__date">(2024)</h4>
+                  <ul class="exp__list">
+                    <li><strong>ZooQuarium</strong><span>Exhibitor</span></li>
+                    <li><strong>CommD Taloojor</strong><span>Exhibitor</span></li>
+                  </ul>
+                </section>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact -->
+      <footer class="contact" id="contact">
+        <div class="contact__inner">
+          <div class="contact__left">
+            <h2 class="contact__title">Contact me</h2>
+
+            <form class="contact-form" id="contactForm" novalidate>
+              <label class="field">
+                <span>Mail</span>
+                <input type="email" name="email" autocomplete="email" required>
+              </label>
+              <label class="field">
+                <span>Subject</span>
+                <input type="text" name="subject" required>
+              </label>
+              <label class="field">
+                <span>Message</span>
+                <textarea name="message" rows="2" required></textarea>
+              </label>
+              <button type="submit" class="contact-form__send">Send</button>
+              <p class="contact-form__status" id="formStatus" role="status"></p>
+            </form>
+
+            <!-- Replace with your real CV file -->
+            <a class="swirl-link swirl-link--light" href="./CV.pdf" download="Jittakawee_Kaewbuasa_CV.pdf">
+              <img src="./assets/swirls/swirl-left-1.png" alt="">
+              <span>Download CV</span>
+              <img src="./assets/swirls/swirl-left-1.png" alt="">
+            </a>
+          </div>
+
+          <dl class="contact__info">
+            <dt>Email</dt>
+            <dd><a href="mailto:jittakaweejj@gmail.com">jittakaweejj@gmail.com</a></dd>
+            <dt>Phone</dt>
+            <dd><a href="tel:+66937764656">+66 93 776 4656</a></dd>
+            <dt>Instagram</dt>
+            <dd><a href="https://www.instagram.com/yelinnnnlin/" target="_blank" rel="noopener">yelinnnnlin</a></dd>
+          </dl>
+        </div>
+      </footer>
+    </section>
+
+
+    <!-- ================= WORKS (page19nov-13 / -14) ================= -->
+    <section class="page page--works" data-page="works" aria-label="Works">
+      <div class="container">
+
+        <div class="filters">
+          <div class="filters__group" role="tablist" aria-label="Filter works by category">
+            <button class="filter filter--all is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter" data-filter="graphic"      role="tab" aria-selected="false">Graphic/Illustration</button>
+            <button class="filter" data-filter="publication"  role="tab" aria-selected="false">Publication</button>
+            <button class="filter" data-filter="photo"        role="tab" aria-selected="false">Photo</button>
+            <button class="filter" data-filter="installation" role="tab" aria-selected="false">Installation</button>
+          </div>
+          <a href="#/archive" class="swirl-link filters__archive">
+            <img src="./assets/swirls/swirl-left-1.png" alt="">
+            <span>Archive</span>
+            <img src="./assets/swirls/swirl-left-1.png" alt="">
+          </a>
+        </div>
+
+        <!-- Two columns, like page19nov-13.
+             data-cats = which filter buttons show this work (space separated)
+             --w = picture width, --x = shift from the column's left edge (px on the 1440px design)
+             order = position in the single column on phones -->
+        <div class="works-grid" id="worksList">
+          <ul class="works-col works-col--left">
+            <li class="work" data-cats="installation" style="order:1">
+              <a href="#/works/entity" class="work__link" style="--w:556.6; --x:0">
+                <span class="work__thumb"><img src="./icon/web/entity.jpg" alt="" loading="lazy"></span>
+                <span class="work__title">Dialogue of Entity, 2026</span>
+              </a>
+            </li>
+            <li class="work" data-cats="installation" style="order:3">
+              <a href="#/works/ven" class="work__link" style="--w:572; --x:0">
+                <span class="work__thumb"><img src="./icon/web/ven.png" alt="" loading="lazy"></span>
+                <span class="work__title">The Vengeance Rise, 2026</span>
+              </a>
+            </li>
+            <li class="work" data-cats="photo installation" style="order:5">
+              <a href="#/works/whatisee" class="work__link" style="--w:676; --x:0">
+                <span class="work__thumb"><img src="./icon/web/whatisee.png" alt="" loading="lazy"></span>
+                <span class="work__title">What I see, 2025</span>
+              </a>
+            </li>
+            <li class="work" data-cats="graphic" style="order:7">
+              <a href="#/works/betong" class="work__link" style="--w:481; --x:56">
+                <span class="work__thumb"><img src="./icon/web/betong.png" alt="" loading="lazy"></span>
+                <span class="work__title">Betong, 2025</span>
+              </a>
+            </li>
+            <li class="work" data-cats="graphic" style="order:9">
+              <a href="#/works/banner" class="work__link" style="--w:380; --x:110">
+                <span class="work__thumb"><img src="./icon/web/banner.png" alt="" loading="lazy"></span>
+                <span class="work__title">Osaka Aquarium<br>Kaiyukan banner, 2024</span>
+              </a>
+            </li>
+            <li class="work" data-cats="" style="order:11">
+              <a href="#/works/nothing" class="work__link" style="--w:392; --x:100">
+                <span class="work__thumb"><img src="./icon/web/nothing.jpg" alt="" loading="lazy"></span>
+                <span class="work__title">Nothing But Dream, 2023</span>
+              </a>
+            </li>
+          </ul>
+
+          <ul class="works-col works-col--right">
+            <li class="work" data-cats="graphic publication" style="order:2">
+              <a href="#/works/again" class="work__link" style="--w:480; --x:0">
+                <span class="work__thumb"><img src="./icon/web/again.jpg" alt="" loading="lazy"></span>
+                <span class="work__title">Again And Again, 2026</span>
+              </a>
+            </li>
+            <li class="work" data-cats="graphic" style="order:4">
+              <a href="#/works/phusa" class="work__link" style="--w:490.6; --x:0">
+                <span class="work__thumb"><img src="./icon/web/phusa.jpg" alt="" loading="lazy"></span>
+                <span class="work__title">Puen Phusa, 2025</span>
+              </a>
+            </li>
+            <li class="work" data-cats="graphic publication" style="order:6">
+              <a href="#/works/terra" class="work__link" style="--w:455.8; --x:19">
+                <span class="work__thumb"><img src="./icon/web/terra.png" alt="" loading="lazy"></span>
+                <span class="work__title">Terra Magazine, 2025</span>
+              </a>
+            </li>
+            <li class="work" data-cats="" style="order:8">
+              <a href="#/works/self" class="work__link" style="--w:493; --x:0">
+                <span class="work__thumb"><img src="./icon/web/self.jpg" alt="" loading="lazy"></span>
+                <span class="work__title">Self, 2025</span>
+              </a>
+            </li>
+            <li class="work" data-cats="" style="order:10">
+              <a href="#/works/bellenos" class="work__link" style="--w:336.7; --x:91">
+                <span class="work__thumb"><img src="./icon/web/bellenos.png" alt="" loading="lazy"></span>
+                <span class="work__title">Bellenos, 2024</span>
+              </a>
+            </li>
+            <li class="work" data-cats="" style="order:12">
+              <a href="#/works/samsara" class="work__link" style="--w:392; --x:37">
+                <span class="work__thumb"><img src="./icon/web/samsara.jpg" alt="" loading="lazy"></span>
+                <span class="work__title">Samsara, 2023</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================= PROJECT DETAIL (page19nov-15 → 19) =================
+         Filled in by script.js from the PROJECTS list. Edit text/images there. -->
+    <section class="page page--project" data-page="project" aria-label="Project">
+      <article class="container project" id="projectView"></article>
+    </section>
+
+
+    <!-- ================= ARCHIVE (page19nov-20) =================
+         Photos are placed in two columns by script.js (ARCHIVE list). -->
+    <section class="page page--archive" data-page="archive" aria-label="Archive">
+      <div class="container">
+        <h2 class="page-title">Archive</h2>
+        <div class="archive-grid" id="archiveGrid"></div>
+
+        <a href="#/works" class="swirl-link archive__back">
+          <img src="./assets/swirls/swirl-left-1.png" alt="">
+          <span>Back to Works</span>
+          <img src="./assets/swirls/swirl-left-1.png" alt="">
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
